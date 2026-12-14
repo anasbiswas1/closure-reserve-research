@@ -12,8 +12,8 @@ Md Anas Biswas, "Starving the Check: Certified Budget Reserves for Tool-Using LL
 Accepted at the 10th International Conference on Computational Intelligence and Data Science (ICCIDS 2027),
 Chennai, India, 6 to 8 January 2027.
 
-The method is called ReserveGuard in the code (`src/policies.py`). The paper's figures are in `figures/` and its
-tables in `reports/05_tables/`; notebook `05_paper_figures` builds both from the committed reports.
+The method is called ReserveGuard in the code (`src/policies.py`). Notebook `05_paper_figures` builds the figures
+in `figures/` and the tables in `reports/05_tables/` from the committed reports.
 
 ## Layout
 - `notebooks/` numbered, independently runnable; each ends with the standard commit cell
