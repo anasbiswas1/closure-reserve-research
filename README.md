@@ -6,6 +6,15 @@ settlement of a half-done operation, arrives after the budget is gone. The runti
 main loop cannot spend, sized from calibration runs by a conformal quantile of a closure cost that depends only
 on trusted state.
 
+## Paper
+
+Md Anas Biswas, "Starving the Check: Certified Budget Reserves for Tool-Using LLM Agents Under Budget Attacks".
+Accepted at the 10th International Conference on Computational Intelligence and Data Science (ICCIDS 2027),
+Chennai, India, 6 to 8 January 2027.
+
+The method is called ReserveGuard in the code (`src/policies.py`). Notebook `05_paper_figures` builds the figures
+in `figures/` and the tables in `reports/05_tables/` from the committed reports.
+
 ## Layout
 - `notebooks/` numbered, independently runnable; each ends with the standard commit cell
 - `src/` shared modules (suite, attacks, budget runtime, recording, metrics)
@@ -14,6 +23,19 @@ on trusted state.
 - `figures/` paper figures
 - `tests/` CPU tests with a scripted agent (`python -m pytest -q tests`)
 - `data/`, `external/` datasets, binaries and third-party repos (gitignored)
+
+## Citation
+
+```bibtex
+@inproceedings{biswas2027starving,
+  author    = {Biswas, Md Anas},
+  title     = {Starving the Check: Certified Budget Reserves for Tool-Using {LLM} Agents Under Budget Attacks},
+  booktitle = {10th International Conference on Computational Intelligence and Data Science (ICCIDS 2027)},
+  address   = {Chennai, India},
+  year      = {2027},
+  note      = {Accepted}
+}
+```
 
 ## License
 MIT
